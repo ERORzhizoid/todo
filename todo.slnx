@@ -1,0 +1,14 @@
+<Solution>
+  <Folder Name="/Data/">
+    <File Path="ApplicationDbContext.cs" />
+    <File Path="DbInitializer.cs" />
+  </Folder>
+  <Folder Name="/Models/">
+    <File Path="AdminNotification.cs" />
+    <File Path="Category.cs" />
+    <File Path="Note.cs" />
+    <File Path="TodoItem.cs" />
+    <File Path="User.cs" />
+  </Folder>
+  <Project Path="todo/todo.csproj" />
+</Solution>
